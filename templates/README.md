@@ -146,6 +146,7 @@ description: >-
 - **X 上设计 / UI / UX / PM 高收藏帖与链接表（2026-08..10）** → [`x-design-reading-list-2026-10.md`](./x-design-reading-list-2026-10.md)：Top 10 + 主题分组 + ≥5k star 的 repo 与带内容注释的站点（代码组件库单列）；短文 / 清单要点转述在 [`reading-notes/`](./reading-notes/README.md)；pack 已有的只留指针。
 - **社媒设计资源长清单去重 / 免费与源码宣传核验** → [`reading-notes/design-resource-triage-2026-11-09.md`](./reading-notes/design-resource-triage-2026-11-09.md)；24 个目的地只新增 60fps / beUI，3 个已有入口增强；逐项记录不收的理由，不另造推荐目录。
 - **先识别硬结构再编译专用求解器 / harness 与元求解器（X 线程序读，2026-11-22）** → [`reading-notes/meta-solver-platform-thread-2026-11-22.md`](./reading-notes/meta-solver-platform-thread-2026-11-22.md)；文首先是归纳原则，其后为宣布串、主帖与本会话全部回复原文及链接；不带入具体项目情景。
+- **Niche Tasks / CFE 3D 产品片 / almonk Rex 站点 UI 进三维（X 观察，2026-12-06）** → [`niche-tasks/cfe-3d/almonk-rex-ui-video-3d-pipeline-2026-12-06.md`](./niche-tasks/cfe-3d/almonk-rex-ui-video-3d-pipeline-2026-12-06.md)；权宜置于本 pack，因尚未在 GitHub 找到独立 Niche Tasks 仓；文首先是精华提炼，其后为原文与链接。独立仓出现后迁走。
 
 [`inspiration-sources.md`](./inspiration-sources.md) 按同一任务族群整理外部站点。一次只开 1–2 个站，记下可复用机制和明确不抄的部分，然后回到本路由选择资产；禁止整站 mirror gallery。
 

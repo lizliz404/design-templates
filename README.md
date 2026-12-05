@@ -86,6 +86,7 @@ design-templates/
     brand-identity/         ← logo / favicon / OG 合同与参照捕获
     cases/                  ← 公开产品只读拆解
     reading-notes/          ← 长文序读收编
+    niche-tasks/            ← Niche Tasks 权宜存放（独立仓未见时）；首个任务 cfe-3d
     lab/ · isometric-figures/ · visual-footer-gallery/ · archive/
     *.md                    ← 顶层契约：stack 选型、IA、字体、留白、i18n、checklist
 ```
