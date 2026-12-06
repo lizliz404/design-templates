@@ -15,4 +15,15 @@
 
 **主要矛盾：** 四条里真正适合「先做全盘模仿、再挂 share」的，不是画得最满的那条，而是 **栈已是浏览器 Three.js 像素岛、且 MIT 同赛道轮子最多** 的 Quack 热带 vignette。Civort 是 CSP+AE 分层手绘；boiledlemon 是自研动作 RPG 实机；goosd 是像素肉鸽平衡试玩。三条都能学，但首刀复刻应打 Quack。
 
-本轮**只交付研究与回执**，未开工复刻代码。
+## 复刻
+
+首刀源码：[`remake/quack-tropical/`](./remake/quack-tropical/)（Tropical island pixel diorama）。
+
+```bash
+cd templates/visual-remake-lab/remake/quack-tropical
+python3 -m http.server 8877 --bind 127.0.0.1
+# http://127.0.0.1:8877/   ·  ?still=1 关水面与相机漂
+```
+
+对照关键帧：[`assets/quack-tropical/`](./assets/quack-tropical/)。达到可挂个人站的 9/10 后再拷到 `lizliz.xyz/public/share/`。
+
