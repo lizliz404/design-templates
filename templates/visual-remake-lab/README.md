@@ -1,5 +1,8 @@
 # Visual remake lab（四帖视觉复刻观测与接手）
 
+> **Living home moved (2026-12-07):** all continuing work, remake, keyframes, and original videos now live in [`lizliz404/niche-tasks`](https://github.com/lizliz404/niche-tasks) → [`002-visual-remake-lab/`](https://github.com/lizliz404/niche-tasks/tree/master/002-visual-remake-lab). This `design-templates` copy is a frozen snapshot (research tip `6b3cd6c`, remake tip `ea5e608`); do not treat it as SOT.
+
+
 观测包。入口是 Liz 2026-12-07 丢的四条 X 帖。四条**不是**同一赛道，但按她的要求：**研究拆解、关键帧、后续复刻源码，全部落在本夹**，不拆到 pixel / kinetic / cinema 等旧 pack。复刻做到能上 [lizliz.xyz/share](https://lizliz.xyz/) 时，成品也先放本夹，再拷贝到个人站。
 
 ## 文档

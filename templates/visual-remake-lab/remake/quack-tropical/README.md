@@ -1,3 +1,5 @@
+> Living remake: `lizliz404/niche-tasks` `002-visual-remake-lab/remake/quack-tropical/`.
+
 # Tropical island pixel diorama
 
 Browser remake for Liz’s visual-remake-lab. Full-imitation vignette: lighthouse, pier, coral bay, world-edge foam cut, pixel/dither post.
