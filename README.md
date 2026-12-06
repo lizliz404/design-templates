@@ -91,6 +91,7 @@ design-templates/
     creative-ai-demo-wheels/← AI 创意浏览器演示 / Agent Skill 策展（Meng To Four creators）
     kinetic-bloom-reels/    ← 程序化无缝竖屏花循环 / Teknosis 风 Reel
     code-cinema-shorts/     ← 纯代码电影短片（Wingspan / Blender+Python）
+    visual-remake-lab/      ← 四帖视觉复刻实验室（研究+复刻同夹）
     lab/ · isometric-figures/ · visual-footer-gallery/ · archive/
     *.md                    ← 顶层契约：stack 选型、IA、字体、留白、i18n、checklist
 ```

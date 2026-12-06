@@ -151,6 +151,7 @@ description: >-
 - **AI 创意浏览器演示 / Agent Skill 策展（Meng To Four creators，2026-12-06）** → [`creative-ai-demo-wheels/`](./creative-ai-demo-wheels/)；帖子簇、Meng To OSS、同赛道 OSINT；与 pixel 专册分域，不并入。
 - **程序化无缝竖屏花循环 / Teknosis 风 IG Reel + 壁纸（kinetic-bloom，2026-12-06）** → [`kinetic-bloom-reels/`](./kinetic-bloom-reels/)；SDF 本地出片接手文；与像素引擎、电影短片分域。
 - **纯代码电影短片 / Blender+Python 成片（Wingspan 等，2026-12-06）** → [`code-cinema-shorts/`](./code-cinema-shorts/)；提示词合同与管线接手；Sonnet Next 未核；与无缝 Reel 分域。
+- **四帖视觉复刻实验室 / Civort·boiledlemon·newgod·Quack（2026-12-07）** → [`visual-remake-lab/`](./visual-remake-lab/)；四帖原委接手 + 轮子 OSINT；复刻与 share 成品也落本夹；不拆到其它 pack。
 - **Niche Tasks / CFE 3D 产品片 / almonk Rex 站点 UI 进三维（X 观察，2026-12-06）** → [`niche-tasks/cfe-3d/almonk-rex-ui-video-3d-pipeline-2026-12-06.md`](./niche-tasks/cfe-3d/almonk-rex-ui-video-3d-pipeline-2026-12-06.md)；权宜置于本 pack，因尚未在 GitHub 找到独立 Niche Tasks 仓；文首先是精华提炼，其后为原文与链接。独立仓出现后迁走。
 
 [`inspiration-sources.md`](./inspiration-sources.md) 按同一任务族群整理外部站点。一次只开 1–2 个站，记下可复用机制和明确不抄的部分，然后回到本路由选择资产；禁止整站 mirror gallery。
