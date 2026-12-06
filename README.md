@@ -87,8 +87,10 @@ design-templates/
     cases/                  ← 公开产品只读拆解
     reading-notes/          ← 长文序读收编
     niche-tasks/            ← Niche Tasks 权宜存放（独立仓未见时）；首个任务 cfe-3d
-    pixel-animation-wheels/ ← 像素+动画 OSS 轮子观测（pixelcore + cfenghub 中文安利；帖/人/OSINT 分册）
+    pixel-animation-wheels/ ← 像素+动画 OSS 轮子观测（pixelcore + Emberwick 原委接手 + cfenghub）
     creative-ai-demo-wheels/← AI 创意浏览器演示 / Agent Skill 策展（Meng To Four creators）
+    kinetic-bloom-reels/    ← 程序化无缝竖屏花循环 / Teknosis 风 Reel
+    code-cinema-shorts/     ← 纯代码电影短片（Wingspan / Blender+Python）
     lab/ · isometric-figures/ · visual-footer-gallery/ · archive/
     *.md                    ← 顶层契约：stack 选型、IA、字体、留白、i18n、checklist
 ```
