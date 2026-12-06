@@ -807,7 +807,7 @@
 **附录 B/D：** 删除误用用户 id 的 `i/status` 行（`1125309529145524224`、`1391746138986844167`、`1720665183188922368`、`1873002252266561536`、`2085838061347217408`、`2119065442967023616`）；「积灰」原文未能在本会话检索到对应帖，已丢弃该坏 id 行；「逐帧还原 / 老规矩讲解 / Grok Bot 记录 / 独立游戏制作人」已改到核实帖 id 与 handle。
 
 - **不是「没看」**：帖 A 会话、FAQ 会话、Skill/公司注册会话、帖 B 会话均已翻页至空；作者相关检索与帖 A 引用已大篇幅翻页。低信息回复不逐字粘贴，但进附录清单并带链接。
-- **低信息量（附录 B）**：空赞、表情、「干货/学习/逐帧」等；已读，代表性例子见正文旧抽样，完整 id 在附录 B。
+- **低信息量（附录 B）**：空赞、表情、「干货/学习/逐帧」等；已读，代表性例子见正文，完整 id 在附录 B。
 - **交作业跟做（附录 C）**：扫码试玩/「跟着做了」为主、几乎无方法增量者列清单，不整帖复述。
 - **中等信息（附录 D）**：有一句观察但构不成方法/合规/数据增量者列清单。
 - **作者收入日报**：属本线经营续报；指标重复度高者列清单，不逐日全文。若某日带新方法/新坑，进实质附录。
@@ -1498,8 +1498,6 @@
 
 ## 附录 B · 帖 A 会话低信息量回复清单（已阅读，不逐字展开）
 
-- https://x.com/benshandebiao/status/2121562931309724141 — @ilovek8s 边干边学
-- https://x.com/okooo5km/status/2121509341387956541 — @benshandebiao 干货满满
 共 35 条。代表例见正文；下列为全部 id。
 
 - https://x.com/DongQingAsk/status/2121449164127277094 — @benshandebiao 这教程太牛了啊，很到位，我得给我的兄弟们看看了
@@ -1507,9 +1505,10 @@
 - https://x.com/trentaizzz/status/2121458953850884495 — @benshandebiao 很厉害的 干货很多
 - https://x.com/ChengGuangxin/status/2121504233933734351 — @benshandebiao 有bug啊 https://t.co/Ly9lR0Hyxl
 - https://x.com/benshandebiao/status/2121505039806341629 — @ChengGuangxin 啥 bug
+- https://x.com/okooo5km/status/2121509341387956541 — @benshandebiao 干货满满
 - https://x.com/benshandebiao/status/2121510074212667488 — @okooo5km 把目前知道的小小经验都分享出来了
-- https://x.com/ydyd183915/status/2124891880827895812 — @benshandebiao @okooo5km 我将逐帧还原，老板，都下来这个用多少token
 - https://x.com/ilovek8s/status/2121562687654228218 — @benshandebiao 我将逐帧学习
+- https://x.com/benshandebiao/status/2121562931309724141 — @ilovek8s 边干边学
 - https://x.com/lvlongying559/status/2121586518271906242 — @benshandebiao 愿意付费
 - https://x.com/wquguru/status/2121591173265715300 — @benshandebiao 超级干货
 - https://x.com/benshandebiao/status/2121592548288602405 — @wquguru 🫡
@@ -1526,6 +1525,7 @@
 - https://x.com/ZhChueng/status/2123239983985385543 — @benshandebiao 非常详细，这样的人不成功才奇怪啊👍
 - https://x.com/fzr45188178/status/2123263400021275103 — @benshandebiao 大佬的干货
 - https://x.com/Xiaobinlly/status/2123302022833463779 — @benshandebiao 1
+- https://x.com/ydyd183915/status/2124891880827895812 — @benshandebiao @okooo5km 我将逐帧还原，老板，都下来这个用多少token
 - https://x.com/dagu2020/status/2125466660455043350 — 真是好文章啊 https://t.co/JvNBiAVwD9
 - https://x.com/meow7tdj/status/2125509663160729952 — @benshandebiao 😁
 - https://x.com/gh585055348233/status/2125522402134405565 — @benshandebiao 我在抖音刷到过你哈哈
@@ -1535,6 +1535,7 @@
 - https://x.com/qingdanqianlv/status/2125901393307595045 — @benshandebiao 学到了！
 - https://x.com/I0Gla/status/2125923529220927778 — @benshandebiao 收藏了=学到了😶
 - https://x.com/luckey0726/status/2126007624777052335 — @benshandebiao 非常好的一篇推文！高质量
+
 ## 附录 C · 帖 A 会话「交作业 / 跟做」帖清单
 
 共 3 条。
