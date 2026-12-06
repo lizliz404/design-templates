@@ -119,3 +119,8 @@ LittleJS / Pixi / Phaser：成熟、文档、性能故事清楚。**代价：** 
 - GitHub：`xikhar/*`、`patch-gg/pixelfx`、`KilledByAPixel/LittleJS`、`pixijs/pixi.js`、`phaserjs/phaser`、`danieljan-design/noxe-pixel-engine`、`draphael89/pixel-arpg-starter`、`with-pebbly/aseprite-ai-artist`、`beetrootpaul/beetpx`、`theatrejs/theatrejs`、`mriiiron/wesa`、`0xfe/jungle`、`Mairon31/ppae-engine` 等 API/README
 - X：入口与技能簇、@s21walker / @gavinpurcell / @nagi_aiwatch / @tetumemo / @aiflowdaily
 - Web：pixelcore README、[thereelstack 实验室笔记](https://thereelstack.com/lab/pixelcore-agent-skill-lit-pixel-art-animations-games-webgl2)、[Sulat](https://news.sulat.com/2026/12/05/pixelcore-skill/)、[daily.dev 像素资源帖](https://daily.dev/posts/four-resources-for-turning-image-references-into-usable-pixel-art-nbv6ecgvk)、[skills.sh pixelcore](https://www.skills.sh/xikhar/pixelcore/pixelcore)
+
+## 本轮新增指针（2026-12-06 续）
+
+- **中文分发：** [@cfenghub 安利帖](./cfenghub-pixelcore-zh-promo-thread-2026-12-06.md) 复用 xikhar 原片 + 三步中文流程；轮子仍是 pixelcore。详见 [中文分发 OSINT](./cfenghub-zh-distribution-osint-2026-12-06.md)（**新**；不改上表竞品行）。
+- **跨赛道策展：** Meng To 四格帖把 Emberwick 与 3D/UI/SFX 捆在一起 → 另册 [`../creative-ai-demo-wheels/`](../creative-ai-demo-wheels/)。其中 pixel 选型仍以本文为准。
