@@ -116,6 +116,7 @@ description: >-
 - **Playful 等距空状态 / 物体入场回弹 / 角色微交互家族** → [`ui-patterns/playful-isometric-empty-states.md`](./ui-patterns/playful-isometric-empty-states.md)；Divan Raj 四段视频拆层与复刻建议，串联密码腊肠狗、投喂仓鼠和 Hairline；装饰时序不冒充输入或进度反馈。
 - **Playful 密码强度 / 指标即身体** → [`ui-patterns/stretchy-dog-password-meter.md`](./ui-patterns/stretchy-dog-password-meter.md)；输入框变宽、腊肠狗等宽拉伸、表情与毒舌文案分档（Ramin Nasibov 原作）；鼓励长度不拦人，严肃产品换普通强度提示。
 - **Hand-drawn controls** → [`ui-patterns/hand-drawn-controls.md`](./ui-patterns/hand-drawn-controls.md)；手绘 boiling 控件（drawably 蒸馏，MIT）：seeded SVG 叠在真控件下，a11y 来自真控件；playful / landing 表面专用，dense B2B admin 换资产。
+- **ozzy craft 拟物微交互实验（ozzyx.xyz/craft，2026-12-20）** → [`ui-patterns/ozzy-craft-experiments/`](./ui-patterns/ozzy-craft-experiments/)；17 件「控件 but 真实物件」：物件物理承担 UI 状态（像素衰减=倒计时、落袋=确认、装配=加载），附面向 AI 的源码提示词；按件取用，许可未声明、不镜像源码，商标与素材需替换。
 
 ## Decks / diagrams
 

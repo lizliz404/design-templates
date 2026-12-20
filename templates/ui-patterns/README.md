@@ -33,6 +33,7 @@
 - **Progressive 3D assembly** → [`progressive-assembly-3d.md`](./progressive-assembly-3d.md)：一动作一块、k/N、pause/rotate/zoom 和 2D fallback；把 3D 变成状态解释器而非装饰球。
 - **Liquid gooey micro-interactions** → [`liquid-gooey-micro-interactions.md`](./liquid-gooey-micro-interactions.md)：React 液滴黏滞融合微交互（npm `liquid-gooey`，MIT）；小面积 chrome 的手感层，剪影层过滤镜、内容层保持清晰；不承担语义状态。
 - **Hand-drawn controls** → [`hand-drawn-controls.md`](./hand-drawn-controls.md)：drawably（MIT）手绘 boiling 控件；seeded SVG 叠在真控件下，a11y 来自真控件；playful 表面专用，dense B2B admin 换资产。
+- **ozzy craft experiments** → [`ozzy-craft-experiments/`](./ozzy-craft-experiments/)：ozzy（interior.dev 作者）17 件拟物微交互，含逐件机制、关键帧、可复用原则与许可边界；playful / 消费级表面按件取用。
 - **Playful isometric empty states / 角色微交互家族** → [`playful-isometric-empty-states.md`](./playful-isometric-empty-states.md)：四种线稿空状态，分层与短时序；同家族 dog / hamster 的触发机制对照与 Hairline 选型。
 - **Hamster cookie consent** → [`hamster-cookie-consent.md`](./hamster-cookie-consent.md) + [`snippets/hamster-cookie-consent.html`](./snippets/hamster-cookie-consent.html)：同意项映射为投喂仓鼠；与 stretchy-dog 同作者；学习用手艺，生产慎用。
 - **Stretchy dog password meter** → [`stretchy-dog-password-meter.md`](./stretchy-dog-password-meter.md) + [`snippets/stretchy-dog-password-meter.html`](./snippets/stretchy-dog-password-meter.html)：单一指标映射为真实变长的角色，表情 / 文案分档与奖励态；playful 表面专用。
